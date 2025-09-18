@@ -1,4 +1,3 @@
-
 import React, { useState, useMemo } from 'react';
 import InputField from './shared/InputField';
 import ResultCard from './shared/ResultCard';
@@ -59,6 +58,7 @@ const AgricultureZakat: React.FC = () => {
             unit="كيلوجرام"
             isNisabMet={isNisabMet}
             nisabMessage={`لم يبلغ المحصول نصاب (${AGRICULTURE_NISAB_KG} كجم).`}
+            showInitialMessage={harvestAmount === 0}
         />
     </div>
   );
